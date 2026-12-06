@@ -1,11 +1,5 @@
 # Practice 4
 
-## Quy tắc chung
-
-Các bài dùng C thuần (`#include <stdio.h>`), `int main()`, `scanf` độc lập (không dùng `if (scanf(...))` hay `while (scanf(...))`) và `printf`. Practice 4 tập trung vào hàm tự viết, mảng hai chiều (ma trận), mảng cộng dồn 2D và các kỹ thuật duyệt ma trận.
-
----
-
 ## Bài A: Tập viết hàm
 
 - **Ý tưởng**: Đọc hai số nguyên, truyền địa chỉ vào hàm `swapValues` để hoán đổi giá trị trực tiếp qua con trỏ, sau đó dùng hàm `maxValue` trả về số lớn hơn để in theo đúng định dạng.
